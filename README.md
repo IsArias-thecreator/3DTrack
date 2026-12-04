@@ -9,16 +9,15 @@ A modern community music player for Old and New Nintendo 3DS, created by IsArias
 - Timed lyrics that appear word by word, with complete wrapped lines
 - Layered album art and a 3D startup logo
 
-## Download
+## Download v1.0.0
 
-Get the CIA installer, 3DSX build and complete source bundle from [Releases](https://github.com/IsArias-thecreator/3DTrack/releases). Install the CIA with FBI, or launch the 3DSX from Homebrew Launcher.
+- [CIA installer](https://github.com/IsArias-thecreator/3DTrack/releases/download/v1.0.0/3DTrack.cia) — install with FBI
+- [3DSX build](https://github.com/IsArias-thecreator/3DTrack/releases/download/v1.0.0/3DTrack.3dsx) — launch from Homebrew Launcher
+- [Complete source bundle](https://github.com/IsArias-thecreator/3DTrack/releases/download/v1.0.0/3DTrack-v1.0.0-source.zip)
+- [Release notes and checksums](https://github.com/IsArias-thecreator/3DTrack/releases/tag/v1.0.0)
 
-A 3DS with Luma3DS and dumped DSP firmware is required.
-
-## Build from source
-
-See [Docs/BUILDING.md](Docs/BUILDING.md) in the source bundle.
+A 3DS with Luma3DS and dumped DSP firmware is required. Build instructions are included in the source bundle.
 
 ## Credits and license
 
-3DTrack is based on [3DTube Music](https://github.com/NanoBunTV/3DTube-Music). Original credits are retained in the source, which is released under GPL-3.0-or-later; see [LICENSE.md](LICENSE.md).
+3DTrack is based on [3DTube Music](https://github.com/NanoBunTV/3DTube-Music). Original credits are retained in the source, which is licensed under GPL-3.0-or-later. Created by IsArias.
