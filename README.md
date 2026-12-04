@@ -12,9 +12,15 @@ A modern community music player for Old and New Nintendo 3DS, created by IsArias
 - Dark and light themes with a simplified player
 - Timed lyrics that appear word by word, with complete wrapped lines
 - Layered album art and a 3D startup logo
+- Original sparkle chime on the HOME Menu and a smoother startup logo
 
-## Download v1.0.1
+## Download and install v1.0.2
 
-- [CIA installer](https://github.com/IsArias-thecreator/3DTrack/releases/download/v1.0.1/3DTrack.cia) — install with FBI
-- [Complete source bundle](https://github.com/IsArias-thecreator/3DTrack/releases/download/v1.0.1/3DTrack-v1.0.1-source.zip)
-- [Previous 3DSX build (v1.0.0)](https://github.com/IsArias-thecreator/3DTrack/releases/download/v1.0.0/3DTrack.3dsx) — launch from Homebrew Launcher
+Scan this QR code from FBI → Remote Install → Scan QR Code. The 3DS needs an internet connection.
+
+![Install 3DTrack v1.0.2](3DTrack-v1.0.2-install-qr.png)
+
+- [CIA installer](https://github.com/IsArias-thecreator/3DTrack/releases/download/v1.0.2/3DTrack.cia) — install with FBI
+- [3DSX build](https://github.com/IsArias-thecreator/3DTrack/releases/download/v1.0.2/3DTrack.3dsx) — launch from Homebrew Launcher
+- [Complete source bundle](https://github.com/IsArias-thecreator/3DTrack/releases/download/v1.0.2/3DTrack-v1.0.2-source.zip)
+- [Release notes](https://github.com/IsArias-thecreator/3DTrack/releases/tag/v1.0.2)
