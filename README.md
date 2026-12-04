@@ -1,8 +1,10 @@
 # 3DTrack
 
-![3DTrack logo](icon_large.png)
+![3DTrack logo](3DTrack-logo.png)
 
 A modern community music player for Old and New Nintendo 3DS, created by IsArias.
+
+[Editable SVG logo](3DTrack-logo.svg) · [HOME Menu icon](3DTrack-icon.png) · [Banner](3DTrack-banner.png)
 
 ## Features
 
