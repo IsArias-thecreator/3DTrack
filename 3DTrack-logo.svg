@@ -1,0 +1,10 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" role="img" aria-labelledby="title desc">
+  <title id="title">3DTrack</title>
+  <desc id="desc">A hand-drawn track-shaped number three with a coral beat marker.</desc>
+  <rect width="720" height="220" rx="22" fill="#1b3031"/>
+  <path d="M75 72 C118 48 167 47 171 79 C174 96 150 105 129 110 C153 113 174 123 171 144 C167 176 118 174 75 152" fill="none" stroke="#384e4b" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" transform="translate(4 5)"/>
+  <path d="M75 72 C118 48 167 47 171 79 C174 96 150 105 129 110 C153 113 174 123 171 144 C167 176 118 174 75 152" fill="none" stroke="#f4eddd" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="174" cy="113" r="8" fill="#cb6951"/>
+  <text x="235" y="119" fill="#f4eddd" font-family="Segoe UI, sans-serif" font-size="68" font-weight="600">3DTrack</text>
+  <text x="241" y="158" fill="#b1b8a3" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" letter-spacing="2">MUSIC PLAYER Â· NINTENDO 3DS</text>
+</svg>
