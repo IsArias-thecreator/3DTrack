@@ -1,5 +1,7 @@
 # 3DTrack
 
+![3DTrack logo](icon_large.png)
+
 A modern community music player for Old and New Nintendo 3DS, created by IsArias.
 
 ## Features
@@ -16,8 +18,8 @@ A modern community music player for Old and New Nintendo 3DS, created by IsArias
 - [Complete source bundle](https://github.com/IsArias-thecreator/3DTrack/releases/download/v1.0.0/3DTrack-v1.0.0-source.zip)
 - [Release notes and checksums](https://github.com/IsArias-thecreator/3DTrack/releases/tag/v1.0.0)
 
-A 3DS with Luma3DS and dumped DSP firmware is required. Build instructions are included in the source bundle.
+A 3DS with Luma3DS and dumped DSP firmware is required. [Build instructions](BUILDING.md) are included in the repository and source bundle.
 
 ## Credits and license
 
-3DTrack is based on [3DTube Music](https://github.com/NanoBunTV/3DTube-Music). Original credits are retained in the source, which is licensed under GPL-3.0-or-later. Created by IsArias.
+3DTrack is based on [3DTube Music](https://github.com/NanoBunTV/3DTube-Music). Original credits are retained in the source, which is licensed under [GPL-3.0-or-later](LICENSE.md). Created by IsArias.
