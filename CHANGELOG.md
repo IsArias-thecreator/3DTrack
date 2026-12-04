@@ -1,5 +1,11 @@
 # Changelog
 
+## 3DTrack v1.0.2
+
+- Replaced the HOME Menu banner sound with an original sparkle chime
+- Smoothed the startup 3DTrack mark for cleaner curves on the top screen
+- Added an FBI installation QR code, CIA and 3DSX builds
+
 ## 3DTrack v1.0.1
 
 - Replaced the neon disc artwork with a custom, flat 3 monogram in the HOME Menu icon, banner and player start screen
@@ -14,6 +20,3 @@
 - Reinitialize download and decoder threads whenever the player screen opens again
 - Cancel stale stream requests when changing songs or leaving the player
 - Recover from temporary network stalls and try an alternate stream client for tracks that fail to open
-- Keep search, library, queue, radio and playback features available
-
-Requires a 3DS with Luma3DS and dumped DSP firmware. Install `3DTrack.cia` with FBI or run `3DTrack.3dsx` from the Homebrew Launcher.
